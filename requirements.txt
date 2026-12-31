@@ -1,0 +1,24 @@
+# Dependências do projeto pokemon-type-classifier
+#
+# As bibliotecas abaixo serão descomentadas/fixadas quando o framework de ML
+# (PyTorch ou TensorFlow/Keras) e a interface local (Gradio ou Streamlit)
+# forem escolhidos.
+
+# Framework de ML (escolha um)
+# torch
+# torchvision
+# tensorflow
+
+# Manipulação de dados e imagens
+# pillow
+# numpy
+# pandas
+# scikit-learn
+
+# Gráficos e métricas
+# matplotlib
+# seaborn
+
+# Interface local (escolha um)
+# gradio
+# streamlit
